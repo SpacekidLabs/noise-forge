@@ -1,0 +1,12 @@
+// Cloudflare Workers config: serves site/ as static files at https://noiseforge.spacekidlabs.com
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "noise-forge",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./site",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [{ "pattern": "noiseforge.spacekidlabs.com", "custom_domain": true }],
+  "workers_dev": true
+}
